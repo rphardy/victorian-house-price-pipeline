@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated outputs (rebuild with the three scripts)
+output/
+*.db
+
+# Large source data: download from the sources listed in the README
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.xls
+*.xlsx
+*.zip
+
+# Local settings
+.spyproject/
+.DS_Store
