@@ -21,7 +21,7 @@ A reproducible Python + SQL + Power BI project that cleans public Victorian prop
 | Path | What it is |
 |---|---|
 | `clean_sales.py`, `spatial_join.py`, `build_index.py` | The three pipeline stages |
-| `ProjDash.pdf` | Power BI report (see the refresh note below) |
+| `ProjDash.pdf` | Power BI export |
 | `sample_output/` | Small CSV outputs: SA2, LGA and Victoria indexes, plus QA logs |
 | `docs/` | Dashboard screenshots |
 | `requirements.txt` | Python packages |
@@ -101,7 +101,7 @@ If you run the sales files as downloaded, the yearly summary is an old-format `.
 
 ## Power BI report
 
-The report has four pages: Overview (cards, SA2 map, LGA growth), Trends (LGA and Victoria index lines), Data quality, and Methods and caveats. It was built from the CSV outputs of the pipeline. If you open it, the data are stored in the file, so it displays without the original folders. To refresh it, point each data source at your own `output` folder (File > Options and settings > Data source settings).
+The report has four pages: Overview (cards, SA2 map, LGA growth), Trends (LGA and Victoria index lines), Data quality, and Methods and caveats. It was built from the CSV outputs of the pipeline. Live demonstration or Power BI dashboard file (.pbix) available on request.
 
 ## Limitations
 
