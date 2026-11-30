@@ -1,0 +1,17 @@
+check,value
+suburbs with geography (matched),766
+suburb-year log relatives (both years ok),7290
+possible suburb-year pairs (matched suburbs x 10),7660
+share of possible pairs usable,91.4%
+SA2s with at least one matched suburb,427
+SA2 confidence = Low,365
+SA2 confidence = Medium,38
+SA2 confidence = None,15
+SA2 confidence = High,9
+SA2s with complete 2015-2025 chain (n>=1),412
+sensitivity: SA2s complete both ways,372
+sensitivity: SA2s where excluding split suburbs moves 2025 index by >5 points,8
+"Victoria index 2025 (median of suburb relatives, 2015=100)",176.8
+Victoria growth 2015-25 per this index,76.8%
+Published statewide median house growth 2015-25 (Guide to Property Values 2025),"52% (sales-weighted; this index is equal-weight by suburb, so not directly comparable)"
+LGAs with complete chain,66 of 79

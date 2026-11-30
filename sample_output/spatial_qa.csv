@@ -1,0 +1,12 @@
+check,value
+Victorian SAL / SA2 / LGA polygons,2944 / 522 / 80
+SAL polygons with an SA2 / LGA assigned,2944 / 2944
+match method = exact,593
+match method = base_unique,166
+match method = unmatched,30
+match method = base_plus_council,7
+match method = ambiguous,1
+sales suburbs matched to an SAL,766 of 797
+suburbs flagged split (dominant SA2 share < 60%),54
+two sales suburbs mapped to the same SAL,0
+council-suffixed suburbs checked / mismatching 2025 LGA,7 / 0

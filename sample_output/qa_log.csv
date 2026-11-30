@@ -1,0 +1,19 @@
+check,value
+suburb rows loaded,797
+duplicate locality names,0
+suburb names with council suffix,8
+cells status=carried_forward,11
+cells status=low_sales,875
+cells status=missing,60
+cells status=ok,8618
+prelim cells flagged low_sales,398
+index-eligible cells,8251
+implausible price values (<20k or >20m),0
+annual YoY swings >40% (review),151
+  of which involve a low_sales cell,41
+summary rows (region x quarter x type),54
+summary regions,"Country Victoria, Melbourne Metropolitan, Victoria"
+summary quarters,"2024-2026, 6 distinct"
+reported vs recomputed % change differs by >0.6 pts,0
+suburbs with a 2025 median,797
+median of suburb 2025 medians,770000.0
