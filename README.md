@@ -120,4 +120,5 @@ This project was built with assistance from Claude (Anthropic) for code drafting
 
 ## Licence
 
-Data: see the sources above.
+Code: MIT License.
+Data: See the sources tabled above.
