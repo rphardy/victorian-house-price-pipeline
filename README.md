@@ -1,5 +1,3 @@
-README
-
 # Victorian house price movements by area: a data-quality-first pipeline
 
 A reproducible Python + SQL + Power BI project that cleans public Victorian property sales statistics, assigns suburbs to ABS statistical areas, and builds an **illustrative** chain-linked house price index by SA2 and LGA, with data quality made visible at every step.
